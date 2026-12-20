@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MangaDub Bot</string>
+    <string name="nav_home">Studio</string>
+    <string name="nav_files">Bot Files</string>
+    <string name="nav_rules">Validator</string>
+    <string name="nav_guide">Setup</string>
+    <string name="cd_hero_banner">MangaDub Bot dark ink manga panel studio banner</string>
+    <string name="cd_export_zip">Export complete Telegram bot project ZIP</string>
+    <string name="cd_copy_code">Copy file contents to clipboard</string>
+    <string name="cd_share_file">Share file</string>
+    <string name="cd_back">Go back</string>
+    <string name="cd_toggle_step">Toggle setup step completion</string>
+    <string name="cd_toggle_theme">Toggle dark or light theme</string>
+    <string name="action_export_zip">Export Bot ZIP</string>
+    <string name="action_copy_all">Copy</string>
+    <string name="action_share">Share</string>
+    <string name="action_validate">Run Checks</string>
+    <string name="action_load_valid">Load Valid Sample</string>
+    <string name="action_load_broken">Load Broken Sample</string>
+    <string name="status_not_deployed">Local Project Bundle • Not Deployed</string>
+    <string name="hero_subtitle">Telegram • Gemini Vision • GitHub Actions</string>
+    <string name="hero_title">Manga &amp; Manhwa\nHinglish Dub Bot</string>
+</resources>

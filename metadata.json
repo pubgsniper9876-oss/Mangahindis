@@ -1,0 +1,6 @@
+{
+  "name": "MangaDub Bot",
+  "description": "Zero-API-key Telegram Manga/Manhwa OCR & Hinglish JSON Replacer Bot (free Tesseract OCR on GitHub Actions, 1 secret only) with Android exporter, setup guide, and rule validator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
